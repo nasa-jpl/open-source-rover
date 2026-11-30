@@ -466,7 +466,7 @@ Make sure to install the switch in the correct direction to match the footprint.
 Install these components:
 - U6 LED array
 - J22,J23 raspberry pi ribbon cable headers
-- J25 3x4 male headers - "i2c breakout"
+- J25 3x4 male headers - "i2c breakout" (optional: not included in the DigiKey parts list, UID A15, and the board works without it)
 - J24 1x6 shrouded male header (white color) - "arduino comm"
 - J30 8x1 male header - "signal test header"
 
