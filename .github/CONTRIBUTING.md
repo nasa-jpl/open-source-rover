@@ -40,6 +40,16 @@ The geometry in the PR must match what you show. These are useful extras, but ar
 If you can't provide proof yet, open or comment on an [issue](https://github.com/nasa-jpl/open-source-rover/issues)
 with your idea instead of opening a PR.
 
+### Automatic check
+
+The `check_pr` check reads your PR description. It fails if "Not verified" or "AI use" is missing or empty (gallery
+entries are exempt), or if a PR that changes CAD files or `parts_list/parts_list.csv` has no photo, video or OnShape
+link. Edit the description to run it again. Passing only means that something was provided: a maintainer still judges
+whether it proves the change works.
+
+For maintainers: add the `needs-proof` label to require proof on any other PR, such as changed assembly steps. Add
+`proof-accepted` to waive it, for example when only a link was fixed.
+
 ### AI-assisted contributions
 
 AI tools are welcome, unvalidated AI output is not. We receive many generated fixes that look plausible but that
