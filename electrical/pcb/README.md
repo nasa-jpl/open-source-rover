@@ -1,4 +1,4 @@
-# Control Board Assembly, v2.0.3
+# Control Board Assembly, v2.0.4
 
 The overall Control Board consists of a Motor Board with a Brain Board mounted on top. These are the instructions to assemble these two separate pcbs and mount them together as the unified control board.
 
@@ -7,7 +7,20 @@ The overall Control Board consists of a Motor Board with a Brain Board mounted o
 This document goes through the process of assembling and testing the custom
 Printed Circuit Boards for the project. 
 
-Note that the images in these instructions are taken from an assembly of the v2.0.1 board. There are minimal differences between v2.0.1 and v2.0.3 - such that it wasn't worth doing another photoshoot for v2.0.3. Make sure to follow the written instructions when in doubt.
+Note that the images in these instructions are taken from an assembly of the v2.0.1 board. There are minimal differences between v2.0.1 and v2.0.4 - such that it wasn't worth doing another photoshoot for v2.0.4. Make sure to follow the written instructions when in doubt.
+
+> [!WARNING]
+> **On v2.0.3 and earlier v2.0.x motor boards, some polarity markings are printed backwards.** The version is printed on the front of the board. This is fixed in v2.0.4.
+>
+> | Part | What to do on v2.0.3 and earlier |
+> |---|---|
+> | C7, C25, C27 | Ignore the silkscreen. Put the capacitor's negative stripe (short lead) on the side marked "+", and its positive (long) lead in the shaded half. |
+> | D1 | Ignore the arrow. Follow the tab outline: the metal tab goes on the double-line side, facing away from the fuse, as in [Figure 3.8](#33-solder-resistor-r1-and-power-diode-d1). |
+>
+> C19 is marked correctly on all versions. If you already installed any of these parts following the markings, do not power the board until you have corrected them:
+>
+> - **C7, C25, C27:** a reversed electrolytic capacitor can overheat, vent or fail short. If the board has been powered with one reversed, replace it with a new one, even if it seemed to work. If it has never been powered, you can turn it around.
+> - **D1:** a reversed D1 lets battery current bypass the main fuse, and the rover otherwise works normally, so you will not notice. To check it, disconnect the battery, remove the fuse, and set a multimeter to diode mode. With the red probe on T3 (swt_in) and the black probe on T1 (Batt+) it should conduct, reading roughly 0.1-0.3V, and it should not conduct with the probes swapped. If it is the other way round, turn D1 around and test again. If it conducts both ways or not at all, replace it.
 
 ## Table of Contents
 1. [Part References](#1-part-references)
@@ -21,7 +34,7 @@ Note that the images in these instructions are taken from an assembly of the v2.
 
 Check out the [BOM documents](control_board/BOM)
 
-All parts referenced in these instructions use the schematic "reference designator" from the silk screen on the pcbs. E.g. "C1", "J2", and "R28". You should look up the details of these parts within the [v2.0.3 BOM the board ref parts spreadsheet](control_board/BOM/bom_v2.0.3_board_ref_parts.csv) or the [v2.0.3 BOM other parts spreadsheet](control_board/BOM/bom_v2.0.3_other_parts.csv). This will tell you the unique ID of the part that we use for ordering from Digikey + elsewhere, and will also link to pictures of the part on the relevant website.
+All parts referenced in these instructions use the schematic "reference designator" from the silk screen on the pcbs. E.g. "C1", "J2", and "R28". You should look up the details of these parts within the [v2.0.4 BOM the board ref parts spreadsheet](control_board/BOM/bom_v2.0.4_board_ref_parts.csv) or the [v2.0.4 BOM other parts spreadsheet](control_board/BOM/bom_v2.0.4_other_parts.csv). This will tell you the unique ID of the part that we use for ordering from Digikey + elsewhere, and will also link to pictures of the part on the relevant website.
 
 Generally these instructions have enough images to clearly show and identify the parts, but whenever in doubt the best thing to do is to look up the reference in the BOM spreadsheet.
 
@@ -87,7 +100,10 @@ The pins on the XT30 will be slightly smaller than the holes on the board - this
 
 ### 3.3 Solder resistor R1 and power diode D1
 
-Make sure to attach D1 in the correct orientation!
+Make sure to attach D1 in the correct orientation! The metal tab goes on the double-line side of the footprint, facing away from the fuse, as shown in Figure 3.8. This puts the cathode on the Batt+ side.
+
+> [!WARNING]
+> On v2.0.3 and earlier boards the diode arrow is printed backwards. Follow the tab outline and Figure 3.8, not the arrow. A reversed D1 bypasses the main fuse.
 
 | <img src="images/assembly/PXL_20230413_054943541.jpg" height="300"> |
 |:-:|
@@ -218,7 +234,10 @@ Solder a 5x1 female header to the U3 footprint, and attach M2.5 x 10mm standoffs
 
 The 3.3V bus regulator is a linear voltage regulator and is physically much smaller - it comes in the same packaging as diode D1. Make sure to install the regulator in the correct direction as shown in Figure 3.24.
 
-Capacitor C7 is the decoupling capacitor for the 3.3v bus. Make sure to install C7 in the proper direction, as shown in Figure 3.25. One side of the capacitor has negative polarity indicators on it, that should be installed opposite the "+" sign on the footprint.
+Capacitor C7 is the decoupling capacitor for the 3.3v bus. Make sure to install C7 in the proper direction. One side of the capacitor has negative polarity indicators on it. On v2.0.4 boards, that side goes opposite the "+" sign, in the shaded half of the footprint.
+
+> [!WARNING]
+> On v2.0.3 and earlier boards (including the one in Figure 3.25) the markings for C7, C25 and C27 are printed backwards. On those boards, install the negative side of the capacitor on the side marked "+".
 
 | <img src="images/assembly/u7_bare.png" height="300"> |
 |:-:|
