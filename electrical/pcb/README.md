@@ -17,7 +17,10 @@ Note that the images in these instructions are taken from an assembly of the v2.
 > | C7, C25, C27 | Ignore the silkscreen. Put the capacitor's negative stripe (short lead) on the side marked "+", and its positive (long) lead in the shaded half. |
 > | D1 | Ignore the arrow. Follow the tab outline: the metal tab goes on the double-line side, facing away from the fuse, as in [Figure 3.8](#33-solder-resistor-r1-and-power-diode-d1). |
 >
-> C19 is marked correctly on all versions. If you already installed any of these parts following the markings, do not power the board until you have turned them around: a reversed electrolytic capacitor can fail or vent, and a reversed D1 lets battery current bypass the main fuse.
+> C19 is marked correctly on all versions. If you already installed any of these parts following the markings, do not power the board until you have corrected them:
+>
+> - **C7, C25, C27:** a reversed electrolytic capacitor can overheat, vent or fail short. If the board has been powered with one reversed, replace it with a new one, even if it seemed to work. If it has never been powered, you can turn it around.
+> - **D1:** a reversed D1 lets battery current bypass the main fuse, and the rover otherwise works normally, so you will not notice. To check it, disconnect the battery, remove the fuse, and set a multimeter to diode mode. With the red probe on T3 (swt_in) and the black probe on T1 (Batt+) it should conduct, reading roughly 0.1-0.3V, and it should not conduct with the probes swapped. If it is the other way round, turn D1 around and test again. If it conducts both ways or not at all, replace it.
 
 ## Table of Contents
 1. [Part References](#1-part-references)
