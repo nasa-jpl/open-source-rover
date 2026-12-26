@@ -9688,7 +9688,7 @@
 			(uuid "939fe31b-5691-4f35-9bc6-c03c3c093f37")
 		)
 		(embedded_fonts no)
-		(model "./3d_models/DC-10.STEP"
+		(model "./3d_models/DC-10.step"
 			(offset
 				(xyz 11.4 -3.75 8)
 			)
@@ -12639,8 +12639,8 @@
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start 2.794 0)
-			(end 3.81 0)
+			(start 2.032 0)
+			(end 1.016 0)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -12649,8 +12649,8 @@
 			(uuid "78cdf79c-0455-42ee-8bf8-01d3b8d961f2")
 		)
 		(fp_line
-			(start 2.794 0)
-			(end 1.778 0.762)
+			(start 2.032 0)
+			(end 3.048 0.762)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -12659,8 +12659,8 @@
 			(uuid "4191105f-9bb3-4b43-97fc-f4bbe93ea8e7")
 		)
 		(fp_line
-			(start 1.778 0.762)
-			(end 1.778 0)
+			(start 3.048 0.762)
+			(end 3.048 0)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -12669,8 +12669,8 @@
 			(uuid "be877335-0f76-4b5e-bc3a-b3dbe97c4a7e")
 		)
 		(fp_line
-			(start 1.778 0)
-			(end 1.778 -0.762)
+			(start 3.048 0)
+			(end 3.048 -0.762)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -12679,8 +12679,8 @@
 			(uuid "63ffd5d0-8811-44c5-b993-aad94103665c")
 		)
 		(fp_line
-			(start 1.778 -0.762)
-			(end 2.794 0)
+			(start 3.048 -0.762)
+			(end 2.032 0)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -12689,8 +12689,8 @@
 			(uuid "d047ed73-ee69-49fa-bb7e-32c85fbff225")
 		)
 		(fp_line
-			(start 1.016 0)
-			(end 1.778 0)
+			(start 3.81 0)
+			(end 3.048 0)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -12700,7 +12700,7 @@
 		)
 		(fp_poly
 			(pts
-				(xy 1.778 -0.762) (xy 2.794 0) (xy 1.778 0.762)
+				(xy 3.048 -0.762) (xy 2.032 0) (xy 3.048 0.762)
 			)
 			(stroke
 				(width 0.15)
@@ -12709,6 +12709,16 @@
 			(fill yes)
 			(layer "F.SilkS")
 			(uuid "a562c1b6-6160-4c49-82a2-8b117c20b957")
+		)
+		(fp_line
+			(start 2.032 -0.762)
+			(end 2.032 0.762)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "5f0c7a52-3c1e-4d0b-9a57-2d1c4e8b7f04")
 		)
 		(pad "1" thru_hole rect
 			(at 0 0 180)
@@ -16729,7 +16739,7 @@
 			(uuid "1fd89b78-473e-49f1-b5a4-d52ebd099367")
 		)
 		(embedded_fonts no)
-		(model "./3d_models/DC-10.STEP"
+		(model "./3d_models/DC-10.step"
 			(offset
 				(xyz 11.4 -3.75 8)
 			)
@@ -26928,11 +26938,11 @@
 	(footprint "Capacitor_THT:CP_Radial_D8.0mm_P3.80mm"
 		(layer "B.Cu")
 		(uuid "00000000-0000-0000-0000-00006407fadd")
-		(at 67.8688 65.2526 90)
+		(at 67.8688 61.4526 -90)
 		(descr "CP, Radial series, Radial, pin pitch=3.80mm, , diameter=8mm, Electrolytic Capacitor")
 		(tags "CP Radial series Radial pin pitch 3.80mm  diameter 8mm Electrolytic Capacitor")
 		(property "Reference" "C25"
-			(at 5.5118 -4.7244 0)
+			(at -1.7118 4.7244 0)
 			(layer "B.SilkS")
 			(uuid "04ebd9b0-3afd-4c26-9525-f22e6d006467")
 			(effects
@@ -28615,22 +28625,22 @@
 				(justify mirror)
 			)
 		)
-		(pad "1" thru_hole rect
-			(at 0 0 90)
-			(size 1.6 1.6)
-			(drill 0.8)
-			(layers "*.Cu" "*.Mask")
-			(remove_unused_layers no)
-			(net "GND_motor")
-			(uuid "91ef0180-3dc8-45bb-9ca6-d209d36a8881")
-		)
-		(pad "2" thru_hole circle
-			(at 3.8 0 90)
+		(pad "1" thru_hole circle
+			(at 0 0 270)
 			(size 1.6 1.6)
 			(drill 0.8)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "+5V_motor")
+			(uuid "91ef0180-3dc8-45bb-9ca6-d209d36a8881")
+		)
+		(pad "2" thru_hole circle
+			(at 3.8 0 270)
+			(size 1.6 1.6)
+			(drill 0.8)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "GND_motor")
 			(uuid "733eb20f-5573-4a25-95b3-85129f003003")
 		)
 		(embedded_fonts no)
@@ -30318,11 +30328,11 @@
 	(footprint "Capacitor_THT:CP_Radial_D8.0mm_P3.80mm"
 		(layer "B.Cu")
 		(uuid "00000000-0000-0000-0000-00006408d572")
-		(at 41.8846 65.2526 90)
+		(at 41.8846 61.4526 -90)
 		(descr "CP, Radial series, Radial, pin pitch=3.80mm, , diameter=8mm, Electrolytic Capacitor")
 		(tags "CP Radial series Radial pin pitch 3.80mm  diameter 8mm Electrolytic Capacitor")
 		(property "Reference" "C27"
-			(at 5.461 -4.826 180)
+			(at -1.6610 4.8260 180)
 			(layer "B.SilkS")
 			(uuid "50f8081e-e542-49ba-a841-09fd2587ae90")
 			(effects
@@ -32005,22 +32015,22 @@
 				(justify mirror)
 			)
 		)
-		(pad "1" thru_hole rect
-			(at 0 0 90)
-			(size 1.6 1.6)
-			(drill 0.8)
-			(layers "*.Cu" "*.Mask")
-			(remove_unused_layers no)
-			(net "GND_motor")
-			(uuid "f03db3c1-5997-49f7-893a-0c310d1e7597")
-		)
-		(pad "2" thru_hole circle
-			(at 3.8 0 90)
+		(pad "1" thru_hole circle
+			(at 0 0 270)
 			(size 1.6 1.6)
 			(drill 0.8)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "+5V_motor")
+			(uuid "f03db3c1-5997-49f7-893a-0c310d1e7597")
+		)
+		(pad "2" thru_hole circle
+			(at 3.8 0 270)
+			(size 1.6 1.6)
+			(drill 0.8)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "GND_motor")
 			(uuid "4241075b-844f-40e7-9762-f3f3f926327c")
 		)
 		(embedded_fonts no)
@@ -32039,11 +32049,11 @@
 	(footprint "Capacitor_THT:CP_Radial_D8.0mm_P3.80mm"
 		(layer "B.Cu")
 		(uuid "00000000-0000-0000-0000-0000640918e5")
-		(at 47.1678 55.1688 90)
+		(at 47.1678 51.3688 -90)
 		(descr "CP, Radial series, Radial, pin pitch=3.80mm, , diameter=8mm, Electrolytic Capacitor")
 		(tags "CP Radial series Radial pin pitch 3.80mm  diameter 8mm Electrolytic Capacitor")
 		(property "Reference" "C7"
-			(at 3.8608 -5.6134 180)
+			(at -0.0608 5.6134 180)
 			(layer "B.SilkS")
 			(uuid "5a625ddc-39c3-45d6-83e8-27fc98e2ae4c")
 			(effects
@@ -32792,8 +32802,8 @@
 			(uuid "cf7bd156-c465-4e74-be68-cb1e571c7169")
 		)
 		(fp_line
-			(start -2.509698 2.315)
-			(end -1.709698 2.315)
+			(start -1.7 3.3)
+			(end -0.9 3.3)
 			(stroke
 				(width 0.12)
 				(type solid)
@@ -32882,8 +32892,8 @@
 			(uuid "87af6765-d8ed-4059-acdc-d534600ed0ce")
 		)
 		(fp_line
-			(start -2.109698 2.715)
-			(end -2.109698 1.915)
+			(start -1.3 3.7)
+			(end -1.3 2.9)
 			(stroke
 				(width 0.12)
 				(type solid)
@@ -33726,22 +33736,22 @@
 				(justify mirror)
 			)
 		)
-		(pad "1" thru_hole rect
-			(at 0 0 90)
-			(size 1.6 1.6)
-			(drill 0.8)
-			(layers "*.Cu" "*.Mask")
-			(remove_unused_layers no)
-			(net "GND_motor")
-			(uuid "72c835b7-71bc-418c-bf41-4e7d00545fe8")
-		)
-		(pad "2" thru_hole circle
-			(at 3.8 0 90)
+		(pad "1" thru_hole circle
+			(at 0 0 270)
 			(size 1.6 1.6)
 			(drill 0.8)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "+3.3V_motor")
+			(uuid "72c835b7-71bc-418c-bf41-4e7d00545fe8")
+		)
+		(pad "2" thru_hole circle
+			(at 3.8 0 270)
+			(size 1.6 1.6)
+			(drill 0.8)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "GND_motor")
 			(uuid "30fa7728-0d5a-4e7e-9eb4-b4e737e78915")
 		)
 		(embedded_fonts no)

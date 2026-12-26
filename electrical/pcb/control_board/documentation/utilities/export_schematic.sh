@@ -19,7 +19,7 @@
 #
 # Environment flags (all optional, defaults in brackets)
 # -----------------------------------------------------
-#   VERSION          [v2.0.3]  version label, and the value passed by DEFINE_VAR.
+#   VERSION          [v2.0.4]  version label, and the value passed by DEFINE_VAR.
 #                              The output path no longer depends on it. Note this
 #                              only picks the output directory -- the version
 #                              printed in the title block comes from the project
@@ -45,7 +45,7 @@
 
 set -euo pipefail
 
-VERSION="${VERSION:-v2.0.3}"
+VERSION="${VERSION:-v2.0.4}"
 HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"   # documentation/utilities
 PROJ="$(cd "$HERE/../.." && pwd)"                      # the KiCad project directory
 OUT="$PROJ/documentation"

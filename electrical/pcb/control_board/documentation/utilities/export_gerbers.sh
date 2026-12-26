@@ -26,7 +26,7 @@
 #
 # Environment flags (all optional, defaults in brackets)
 # -----------------------------------------------------
-#   VERSION      [v2.0.3]  version label stamped into the zip filenames. The
+#   VERSION      [v2.0.4]  version label stamped into the zip filenames. The
 #                          input and output paths no longer depend on it.
 #
 #   LAYERS       [see below]  comma separated KiCad layer names. The default is
@@ -54,7 +54,7 @@
 
 set -euo pipefail
 
-VERSION="${VERSION:-v2.0.3}"
+VERSION="${VERSION:-v2.0.4}"
 HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"   # documentation/utilities
 PROJ="$(cd "$HERE/../.." && pwd)"                      # the KiCad project directory
 SRC="$PROJ/gerbers"

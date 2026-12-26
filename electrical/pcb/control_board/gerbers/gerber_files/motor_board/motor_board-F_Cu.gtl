@@ -1,12 +1,12 @@
-%TF.GenerationSoftware,KiCad,Pcbnew,10.0.5*%
-%TF.CreationDate,2026-08-27T17:26:03-05:00*%
+%TF.GenerationSoftware,KiCad,Pcbnew,10.0.9*%
+%TF.CreationDate,2026-12-26T19:05:41+00:00*%
 %TF.ProjectId,motor_board,6d6f746f-725f-4626-9f61-72642e6b6963,rev?*%
 %TF.SameCoordinates,Original*%
 %TF.FileFunction,Copper,L1,Top*%
 %TF.FilePolarity,Positive*%
 %FSLAX46Y46*%
 G04 Gerber Fmt 4.6, Leading zero omitted, Abs format (unit mm)*
-G04 Created by KiCad (PCBNEW 10.0.5) date 2026-08-27 17:26:03*
+G04 Created by KiCad (PCBNEW 10.0.9) date 2026-12-26 19:05:41*
 %MOMM*%
 %LPD*%
 G01*
@@ -1274,14 +1274,13 @@ D25*
 %TO.N,/Motor Board/alert*%
 X121970800Y-48945800D03*
 %TD*%
-D30*
-%TO.P,C25,1*%
-%TO.N,GND_motor*%
-X67868800Y-65252600D03*
 D14*
-%TO.P,C25,2*%
+%TO.P,C25,1*%
 %TO.N,+5V_motor*%
 X67868800Y-61452600D03*
+%TO.P,C25,2*%
+%TO.N,GND_motor*%
+X67868800Y-65252600D03*
 %TD*%
 D18*
 %TO.P,J7,1*%
@@ -1531,23 +1530,20 @@ D25*
 %TO.N,Net-(Q1-Pad3)*%
 X66167000Y-52832000D03*
 %TD*%
-D30*
-%TO.P,C27,1*%
-%TO.N,GND_motor*%
-X41884600Y-65252600D03*
 D14*
-%TO.P,C27,2*%
+%TO.P,C27,1*%
 %TO.N,+5V_motor*%
 X41884600Y-61452600D03*
-%TD*%
-D30*
-%TO.P,C7,1*%
+%TO.P,C27,2*%
 %TO.N,GND_motor*%
-X47167800Y-55168800D03*
-D14*
-%TO.P,C7,2*%
+X41884600Y-65252600D03*
+%TD*%
+%TO.P,C7,1*%
 %TO.N,+3.3V_motor*%
 X47167800Y-51368800D03*
+%TO.P,C7,2*%
+%TO.N,GND_motor*%
+X47167800Y-55168800D03*
 %TD*%
 D18*
 %TO.P,J12,1*%

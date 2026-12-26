@@ -44,7 +44,7 @@ RESERVED = ('KIPRJMOD', 'KISYSMOD')      # path variables, never text substituti
 
 
 def load_text_vars(srcdir):
-    """Project text variables from <project>.kicad_pro, e.g. {'VERSION': 'v2.0.3'}.
+    """Project text variables from <project>.kicad_pro, e.g. {'VERSION': 'v2.0.4'}.
 
     The split boards are standalone .kicad_pcb files with no project beside them,
     so KiCad cannot resolve ${VERSION} in them -- silkscreen would plot the literal

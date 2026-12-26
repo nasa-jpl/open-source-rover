@@ -35,7 +35,7 @@ python3 documentation/utilities/split_boards.py \
 
 Run it without `--write` first to preview. It reports how many items land on
 each board and lists the reference designators, so you can check the result
-before anything is written — for v2.0.3 that is 52 footprints on the brain board
+before anything is written — for v2.0.4 that is 52 footprints on the brain board
 and 96 on the motor board.
 
 The split is geometric: the two board outlines are separated by a 51 mm empty
@@ -63,7 +63,7 @@ previous revision's geometry.
 
 | Variable | Default | Notes |
 |---|---|---|
-| `VERSION` | `v2.0.3` | version label shown in the progress output; paths no longer depend on it |
+| `VERSION` | `v2.0.4` | version label shown in the progress output; paths no longer depend on it |
 | `QUALITY` | `basic` | `basic` matches the flat look of the v2.0.1 images; `high` and `ultra` raytrace |
 | `BACKGROUND` | `opaque` | or `transparent`, `checkered` |
 | `PRESET` | `FOLLOW_PLOT_SETTINGS` | or `FOLLOW_PCB`, or a preset you defined in the 3D viewer |
@@ -103,7 +103,7 @@ each entry is `<kicad layer name>:<output basename>`.
 
 | Variable | Default | Notes |
 |---|---|---|
-| `VERSION` | `v2.0.3` | version label shown in the progress output; the output path no longer depends on it |
+| `VERSION` | `v2.0.4` | version label shown in the progress output; the output path no longer depends on it |
 | `PAGE_SIZE_MODE` | `2` | `0` drawing-sheet page size, `1` current page size, `2` board bounding box only |
 | `DRAWING_SHEET` | `exclude` | the board's paper is A4 while the board is 220 x 329 mm, so the sheet lands off the board area entirely |
 | `FIT_VIEWBOX` | `1` | re-fit each canvas to its content; `0` leaves KiCad's canvas alone |
@@ -168,7 +168,7 @@ documentation/utilities/export_gerbers.sh
 
 Plots each board separately from the split files and writes
 `gerbers/gerber_files/{brain,motor}_board/` plus a
-`<board>_v2.0.3.zip` per board — the archive a fab wants uploaded, laid out the
+`<board>_v2.0.4.zip` per board — the archive a fab wants uploaded, laid out the
 same way the v2.0.1 and v2.0.2 zips were.
 
 Seven layers: both coppers, both masks, both silkscreens, and the board outline.
@@ -185,7 +185,7 @@ version etched on copper you paid for. Re-split first.
 
 | Variable | Default | Notes |
 |---|---|---|
-| `VERSION` | `v2.0.3` | version label stamped into the zip filenames; paths no longer depend on it |
+| `VERSION` | `v2.0.4` | version label stamped into the zip filenames; paths no longer depend on it |
 | `LAYERS` | the seven above | comma separated KiCad layer names |
 | `DRILL_UNITS` | `in` | `in` matches the committed v2.0.1/v2.0.2 drill files; JLCPCB takes either |
 | `ZIP` | `1` | `0` writes loose files only |
@@ -220,7 +220,7 @@ table (below).
 
 | Variable | Default | Notes |
 |---|---|---|
-| `VERSION` | `v2.0.3` | the value `DEFINE_VAR` passes — the version *printed* comes from the text variable unless `DEFINE_VAR` is set |
+| `VERSION` | `v2.0.4` | the value `DEFINE_VAR` passes — the version *printed* comes from the text variable unless `DEFINE_VAR` is set |
 | `DEFINE_VAR` | (unset) | set to `VERSION` to pass `--define-var VERSION=$VERSION`, overriding the project value for one export |
 | `BLACK_AND_WHITE` | `0` | `1` plots monochrome |
 | `THEME` | (schematic default) | colour theme name |
@@ -236,7 +236,7 @@ succeeds; the `Plotted to '...'` line is the one that matters.
 Project → Text Variables** and stored in `Control_Boards.kicad_pro`:
 
 ```json
-"text_variables": { "VERSION": "v2.0.3" }
+"text_variables": { "VERSION": "v2.0.4" }
 ```
 
 The table is project-level, so the same `${VERSION}` resolves in both the

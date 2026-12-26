@@ -27408,7 +27408,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 257.81 240.03 180)
+		(at 257.81 240.03 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -27488,7 +27488,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 265.43 240.03 180)
+		(at 265.43 240.03 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -28112,7 +28112,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 382.27 200.66 270)
+		(at 382.27 200.66 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)

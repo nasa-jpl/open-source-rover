@@ -22,7 +22,7 @@
 #
 # Environment flags (all optional, defaults in brackets)
 # -----------------------------------------------------
-#   VERSION     [v2.0.3]                version label shown in the progress
+#   VERSION     [v2.0.4]                version label shown in the progress
 #                                       output. Paths no longer depend on it.
 #
 #   QUALITY     [basic]                 basic | high | ultra. "basic" is the flat
@@ -54,7 +54,7 @@
 
 set -euo pipefail
 
-VERSION="${VERSION:-v2.0.3}"
+VERSION="${VERSION:-v2.0.4}"
 HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"   # documentation/utilities
 PROJ="$(cd "$HERE/../.." && pwd)"                      # the KiCad project directory
 SRC="$PROJ/gerbers"

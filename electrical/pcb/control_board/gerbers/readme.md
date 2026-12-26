@@ -1,4 +1,4 @@
-# Board files (v2.0.3)
+# Board files (v2.0.4)
 
 `Control_Boards.kicad_pcb` in the project root holds **both** boards in a single
 design. The files here are single-board copies of it:
@@ -7,7 +7,7 @@ design. The files here are single-board copies of it:
 - `motor_board.kicad_pcb` — 96 footprints
 
 They are generated, not hand-edited, and are **not tracked in git** -- they are
-byte-reproducible from `Control_Boards.kicad_pcb` as of the `v2.0.3` tag, so only
+byte-reproducible from `Control_Boards.kicad_pcb` at the matching commit, so only
 the fabrication gerbers under `gerber_files/` are committed. Regenerate them after
 a fresh clone, or after any change to the combined board:
 
