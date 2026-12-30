@@ -95,8 +95,8 @@
     - PPTC061LFBN-RC
     - [Digikey](https://www.digikey.com/en/products/detail/sullins-connector-solutions/PPTC061LFBN-RC/810145?s=N4IgTCBcDaIApwCoGEAMA2AjAGQGICEA5AWgCVkQBdAXyA)
 - Motor output headers
-    - PPTC041LFBN-RC
-    - [Digikey](https://www.digikey.com/en/products/detail/PPTC041LFBN-RC/S7002-ND/810144?utm_campaign=buynow&utm_medium=aggregator&curr=usd&utm_source=octopart)
+    - PPTC042LFBN-RC (2x4)
+    - [Digikey](https://www.digikey.com/en/products/result?keywords=PPTC042LFBN-RC)
     - 3 of them for each section of 4 output channels on the servo driver board
 - note that we don't need to connect the two pin power header, because we aren't routing power through the servo controller board, we're exclusively providing it through the control board
 
