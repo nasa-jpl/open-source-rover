@@ -6,7 +6,7 @@ and should consist of the same parts, just presented in a more readable format. 
 to Digikey.com directly to create a shopping cart.
 Before you place an order, please double check that you have all parts in the right quantities.
 
-The total cost comes out to be **$1421.18** without the GoBilda educational discount (15%) and excluding shipping. **note**: GoBilda may change its pricing without notice.
+The total cost comes out to be **$1425.08** without the GoBilda educational discount (15%) and excluding shipping. **note**: GoBilda may change its pricing without notice.
 
 
 
@@ -121,7 +121,7 @@ Cost to build this assembly: $79.26
 | A7: FUSEHOLDER BLOCKS - PCB - CLIP C | [732-11376-ND](https://www.digikey.com/en/products/result?keywords=732-11376-ND) | $0.68 | 1 | $0.68 |
 | A10: CONN HEADER VERT 12POS 2.54MM | [TSW-104-07-F-T-ND](https://www.digikey.com/en/products/result?keywords=TSW-104-07-F-T-ND) | $1.5 | 4 | $6.0 |
 | A11: CONN HEADER VERT 8POS 2.54MM | [S1012E-08-ND](https://www.digikey.com/en/products/result?keywords=S1012E-08-ND) | $0.47 | 4 | $1.88 |
-| A12: CONN HDR 20POS 0.1 TIN PCB | [S7078-ND](https://www.digikey.com/en/products/result?keywords=S7078-ND) | $1.3 | 1 | $1.3 |
+| A12: CONN HDR 20POS 0.1 TIN PCB | [S7078-ND](https://www.digikey.com/en/products/result?keywords=S7078-ND) | $1.3 | 4 | $5.2 |
 | A13: CONN HEADER VERT 40POS 2.54MM | [S9175-ND](https://www.digikey.com/en/products/result?keywords=S9175-ND) | $0.73 | 2 | $1.46 |
 | A14: CONN HEADER VERT 6POS 2MM | [455-1708-ND](https://www.digikey.com/en/products/result?keywords=455-1708-ND) | $0.36 | 2 | $0.72 |
 | A16: CONN HEADER VERT 20POS 2.54MM | [WM6548-ND](https://www.digikey.com/en/products/result?keywords=WM6548-ND) | $2.52 | 1 | $2.52 |
@@ -147,7 +147,7 @@ Cost to build this assembly: $79.26
 | A9: TERM BLOCK HDR 6POS VERT 3.5MM | [WM25701-ND](https://www.digikey.com/en/products/result?keywords=WM25701-ND) | $2.02 | 3 | $6.06 |
 | B2: TERM BLOCK PLUG 6POS STR 3.5MM | [WM13033-ND](https://www.digikey.com/en/products/result?keywords=WM13033-ND) | $2.59 | 3 | $7.77 |
 
-Cost to build this assembly: $90.8
+Cost to build this assembly: $94.7
 
 ## Extra Parts
 
@@ -237,6 +237,24 @@ You will want threadlocker for several screws so that they don't unscrew themsel
 * A Raspberry Pi 3, 4, or 5 and SD card for the operating system. For the 4 or 5, any amount of RAM should work just fine. Note that only the 5 has two full serial interfaces and thus is the only model that can connect to the motor controllers (Roboclaws) and run bluetooth at the same time.
 
 > (*) The reason you need 14V is that the 12V regulator needs a [dropout voltage](https://www.pololu.com/product/2855#dropout) on top of the output voltage in order to provide 12V. A 12V battery will not work adequately.
+
+## Header pins and sockets
+
+The DigiKey BOM above doesn't include most of the 0.1" (2.54mm) header pins and sockets that the [PCB build guide](../electrical/pcb/README.md) uses to mount the daughter boards and Roboclaws. The single-row pieces are cut to length from longer strips, so get male and female 1x40 strips. Two 1x40 female strips are enough: cutting a female strip usually costs one position per cut.
+
+* Single-row female sockets:
+  * U1 (INA260): one 8x1 and one 3x1 (remove the center pin)
+  * U4 (5V regulator): two 4x1 and one 5x1
+  * U3 (12V regulator): one 5x1
+  * U2 (PCA9685): one 6x1, plus two 1x1 if you use pins for the 5V power connection
+  * J20 (signal test header): one 8x1
+  * RC1, RC2, RC3 (Roboclaws): one 5x1 each
+* Single-row male pins:
+  * INA260: one 8x1 and one 3x1 (remove the center pin)
+  * PCA9685: two 1x1 if you use pins for the 5V power connection, plus pins for the board itself if it didn't come with them
+* Double-row female sockets:
+  * RC1, RC2, RC3 (Roboclaws): one 2x10 each. This is the same part as J21, and A12 in the DigiKey BOM includes them.
+  * U2 (PCA9685): three 2x4 ([PPTC042LFBN-RC](https://www.digikey.com/en/products/result?keywords=PPTC042LFBN-RC))
 
 ## Different wheels
 
