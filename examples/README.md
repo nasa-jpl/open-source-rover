@@ -346,7 +346,7 @@ This was a family project we started in November of 2024. Our goal for this proj
 
 </details>
 
-## Paddy-Rover ([Kit](github.com/apollokit))
+## Paddy-Rover ([Kit](https://github.com/apollokit))
 
 | <image src="images/paddy/paddy1.jpg" height="150"> <image src="images/paddy/paddy2.png" height="150"> |
 |:-:|
@@ -379,7 +379,7 @@ This was a family project we started in November of 2024. Our goal for this proj
   
 https://user-images.githubusercontent.com/14060847/160306700-88ff7ab6-efe0-483a-8637-53a57874fb1f.mp4
   
-## Roverto ([toebes](github.com/toebes))
+## Roverto ([toebes](https://github.com/toebes))
 
 | <image src="images/roverto/roverto.jpg" height="150"> <image src="images/roverto/roverto_climbing_wheel.jpg" height="150"> |
 |:-:|
@@ -404,7 +404,7 @@ Built by the [Cardinal Gibbons Robotics](https://www.cghsnc.org/campuslife/co-cu
 
 </details>
 
-## USAi Labs AUDACITY ([JHPHELAN](github.com/JHPHELAN))
+## USAi Labs AUDACITY ([JHPHELAN](https://github.com/JHPHELAN))
 
 | <image src="images/AUDACITY/Houston-Robotics-Fidelity cropped.jpg" height="150"> <image src="images/AUDACITY/IMG_4751.JPG" height="150"> <image src="images/AUDACITY/IMG_3927.JPG" height="150"> <image src="images/AUDACITY/IMG_3931.JPG" height="150"> |
 |:-:|
